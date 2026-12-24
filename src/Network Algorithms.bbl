@@ -1,5 +1,5 @@
 % $ biblatex auxiliary file $
-% $ biblatex bbl format version 3.2 $
+% $ biblatex bbl format version 3.3 $
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
@@ -16,8 +16,8 @@
   {}
 \endgroup
 
-\datalist[entry]{anyt/global//global/global}
-  \entry{appel}{article}{}
+\datalist[entry]{anyt/global//global/global/global}
+  \entry{appel}{article}{}{}
     \name{author}{2}{}{%
       {{hash=AK}{%
          family={Appel},
@@ -43,7 +43,7 @@
     \field{year}{1976}
   \endentry
 
-  \entry{arora}{inproceedings}{}
+  \entry{arora}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=AS}{%
          family={Arora},
@@ -74,7 +74,7 @@
     \endverb
   \endentry
 
-  \entry{bellman}{article}{}
+  \entry{bellman}{article}{}{}
     \name{author}{1}{}{%
       {{hash=BR}{%
          family={Bellman},
@@ -105,7 +105,7 @@
     \field{urlyear}{2024}
   \endentry
 
-  \entry{berge}{article}{}
+  \entry{berge}{article}{}{}
     \name{author}{1}{}{%
       {{hash=BC}{%
          family={Berge},
@@ -140,7 +140,7 @@
     \field{year}{1957}
   \endentry
 
-  \entry{bartal}{inproceedings}{}
+  \entry{bartal}{inproceedings}{}{}
     \name{author}{3}{}{%
       {{hash=BY}{%
          family={Bartal},
@@ -185,7 +185,7 @@
     \field{year}{2012}
   \endentry
 
-  \entry{brent}{article}{}
+  \entry{brent}{article}{}{}
     \name{author}{2}{}{%
       {{hash=BR}{%
          family={Brent},
@@ -226,7 +226,7 @@
     \field{year}{1980}
   \endentry
 
-  \entry{blaschke}{article}{}
+  \entry{blaschke}{article}{}{}
     \name{author}{2}{}{%
       {{hash=BW}{%
          family={Blaschke},
@@ -255,7 +255,7 @@
     \field{year}{1924}
   \endentry
 
-  \entry{clark}{article}{}
+  \entry{clark}{article}{}{}
     \name{author}{3}{}{%
       {{hash=CBN}{%
          family={Clark},
@@ -302,7 +302,7 @@
     \field{year}{1990}
   \endentry
 
-  \entry{calamoneri2}{article}{}
+  \entry{calamoneri2}{article}{}{}
     \name{author}{3}{}{%
       {{hash=CT}{%
          family={Calamoneri},
@@ -340,7 +340,7 @@
     \field{year}{2022}
   \endentry
 
-  \entry{calamoneri}{article}{}
+  \entry{calamoneri}{article}{}{}
     \name{author}{3}{}{%
       {{hash=CT}{%
          family={Calamoneri},
@@ -386,7 +386,7 @@
     \field{year}{2024}
   \endentry
 
-  \entry{cagalj}{inproceedings}{}
+  \entry{cagalj}{inproceedings}{}{}
     \name{author}{3}{}{%
       {{hash=CM}{%
          family={{\v{C}}agalj},
@@ -420,7 +420,7 @@
     \field{year}{2002}
   \endentry
 
-  \entry{cheng}{article}{}
+  \entry{cheng}{article}{}{}
     \name{author}{5}{}{%
       {{hash=CX}{%
          family={Cheng},
@@ -479,7 +479,7 @@
     \field{year}{2003}
   \endentry
 
-  \entry{christofides}{article}{}
+  \entry{christofides}{article}{}{}
     \name{author}{1}{}{%
       {{hash=CN}{%
          family={Christofides},
@@ -514,7 +514,7 @@
     \field{year}{2022}
   \endentry
 
-  \entry{chang}{article}{}
+  \entry{chang}{article}{}{}
     \name{author}{2}{}{%
       {{hash=CGJ}{%
          family={Chang},
@@ -547,7 +547,7 @@
     \field{year}{1996}
   \endentry
 
-  \entry{chang2}{article}{}
+  \entry{chang2}{article}{}{}
     \true{moreauthor}
     \true{morelabelname}
     \name{author}{2}{}{%
@@ -578,7 +578,7 @@
     \field{year}{2003}
   \endentry
 
-  \entry{cheng2}{inproceedings}{}
+  \entry{cheng2}{inproceedings}{}{}
     \name{author}{6}{}{%
       {{hash=CW}{%
          family={Cheng},
@@ -641,7 +641,7 @@
     \field{year}{2008}
   \endentry
 
-  \entry{cook}{inproceedings}{}
+  \entry{cook}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=CSA}{%
          family={Cook},
@@ -673,7 +673,7 @@
     \field{year}{1971}
   \endentry
 
-  \entry{dantzig}{article}{}
+  \entry{dantzig}{article}{}{}
     \name{author}{3}{}{%
       {{hash=DG}{%
          family={Dantzig},
@@ -722,7 +722,7 @@
     \field{urlyear}{2024}
   \endentry
 
-  \entry{dijkstra}{article}{}
+  \entry{dijkstra}{article}{}{}
     \name{author}{1}{}{%
       {{hash=DE}{%
          family={Dijkstra},
@@ -746,7 +746,7 @@
     \field{year}{1959}
   \endentry
 
-  \entry{edmonds}{article}{}
+  \entry{edmonds}{article}{}{}
     \name{author}{1}{}{%
       {{hash=EJ}{%
          family={Edmonds},
@@ -779,7 +779,7 @@
     \field{year}{1965}
   \endentry
 
-  \entry{seven}{article}{}
+  \entry{seven}{article}{}{}
     \name{author}{2}{}{%
       {{hash=EG}{%
          family={Even},
@@ -820,7 +820,7 @@
     \field{year}{2000}
   \endentry
 
-  \entry{evenlitman}{article}{}
+  \entry{evenlitman}{article}{}{}
     \name{author}{2}{}{%
       {{hash=ES}{%
          family={Even},
@@ -862,7 +862,7 @@
     \field{year}{1997}
   \endentry
 
-  \entry{floyd}{article}{}
+  \entry{floyd}{article}{}{}
     \name{author}{1}{}{%
       {{hash=FRW}{%
          family={Floyd},
@@ -897,7 +897,7 @@
     \field{year}{1962}
   \endentry
 
-  \entry{ford}{book}{}
+  \entry{ford}{book}{}{}
     \name{author}{1}{}{%
       {{hash=FLR}{%
          family={Ford},
@@ -923,7 +923,7 @@
     \field{year}{1956}
   \endentry
 
-  \entry{fortune}{inproceedings}{}
+  \entry{fortune}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=FS}{%
          family={Fortune},
@@ -945,7 +945,7 @@
     \field{year}{1986}
   \endentry
 
-  \entry{friggstad}{inproceedings}{}
+  \entry{friggstad}{inproceedings}{}{}
     \name{author}{2}{}{%
       {{hash=FZ}{%
          family={Friggstad},
@@ -984,7 +984,7 @@
     \field{year}{2014}
   \endentry
 
-  \entry{gastaldello}{inbook}{}
+  \entry{gastaldello}{inbook}{}{}
     \name{author}{3}{}{%
       {{hash=GM}{%
          family={Gastaldello},
@@ -1029,7 +1029,7 @@
     \field{year}{2019}
   \endentry
 
-  \entry{guha}{article}{}
+  \entry{guha}{article}{}{}
     \name{author}{2}{}{%
       {{hash=GS}{%
          family={Guha},
@@ -1071,7 +1071,7 @@
     \field{year}{1998}
   \endentry
 
-  \entry{gorain14}{article}{}
+  \entry{gorain14}{article}{}{}
     \name{author}{2}{}{%
       {{hash=GB}{%
          family={Gorain},
@@ -1112,7 +1112,7 @@
     \field{year}{2014}
   \endentry
 
-  \entry{gorain15}{article}{}
+  \entry{gorain15}{article}{}{}
     \name{author}{2}{}{%
       {{hash=GB}{%
          family={Gorain},
@@ -1152,7 +1152,7 @@
     \field{year}{2017}
   \endentry
 
-  \entry{griggs}{article}{}
+  \entry{griggs}{article}{}{}
     \name{author}{2}{}{%
       {{hash=GJR}{%
          family={Griggs},
@@ -1193,7 +1193,7 @@
     \field{year}{1992}
   \endentry
 
-  \entry{hasunuma}{inproceedings}{}
+  \entry{hasunuma}{inproceedings}{}{}
     \name{author}{4}{}{%
       {{hash=HT}{%
          family={Hasunuma},
@@ -1236,7 +1236,7 @@
     \field{year}{2008}
   \endentry
 
-  \entry{hopcroft}{article}{}
+  \entry{hopcroft}{article}{}{}
     \name{author}{2}{}{%
       {{hash=HJE}{%
          family={Hopcroft},
@@ -1277,7 +1277,7 @@
     \field{year}{1973}
   \endentry
 
-  \entry{imai}{article}{}
+  \entry{imai}{article}{}{}
     \name{author}{3}{}{%
       {{hash=IH}{%
          family={Imai},
@@ -1316,7 +1316,7 @@
     \field{year}{1985}
   \endentry
 
-  \entry{jonas}{book}{}
+  \entry{jonas}{book}{}{}
     \name{author}{1}{}{%
       {{hash=JTK}{%
          family={Jonas},
@@ -1339,7 +1339,7 @@
     \field{year}{1993}
   \endentry
 
-  \entry{karp}{inbook}{}
+  \entry{karp}{inbook}{}{}
     \name{author}{1}{}{%
       {{hash=KRM}{%
          family={Karp},
@@ -1371,7 +1371,7 @@
     \field{year}{1972}
   \endentry
 
-  \entry{kirousis}{article}{}
+  \entry{kirousis}{article}{}{}
     \name{author}{4}{}{%
       {{hash=KLM}{%
          family={Kirousis},
@@ -1416,7 +1416,7 @@
     \field{year}{2000}
   \endentry
 
-  \entry{kuhn}{article}{}
+  \entry{kuhn}{article}{}{}
     \name{author}{1}{}{%
       {{hash=KHW}{%
          family={Kuhn},
@@ -1451,7 +1451,7 @@
     \field{year}{1955}
   \endentry
 
-  \entry{leiserson}{inproceedings}{}
+  \entry{leiserson}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=LCE}{%
          family={Leiserson},
@@ -1482,7 +1482,7 @@
     \field{year}{1980}
   \endentry
 
-  \entry{lichtenstein}{article}{}
+  \entry{lichtenstein}{article}{}{}
     \name{author}{1}{}{%
       {{hash=LD}{%
          family={Lichtenstein},
@@ -1517,7 +1517,7 @@
     \field{year}{1982}
   \endentry
 
-  \entry{moore}{book}{}
+  \entry{moore}{book}{}{}
     \name{author}{1}{}{%
       {{hash=ME}{%
          family={Moore},
@@ -1544,7 +1544,7 @@
     \field{year}{1959}
   \endentry
 
-  \entry{micali}{inproceedings}{}
+  \entry{micali}{inproceedings}{}{}
     \name{author}{2}{}{%
       {{hash=MS}{%
          family={Micali},
@@ -1582,7 +1582,7 @@
     \field{year}{1980}
   \endentry
 
-  \entry{nagarajan}{article}{}
+  \entry{nagarajan}{article}{}{}
     \name{author}{2}{}{%
       {{hash=NV}{%
          family={Nagarajan},
@@ -1615,7 +1615,7 @@
     \field{year}{2012}
   \endentry
 
-  \entry{purohit}{article}{}
+  \entry{purohit}{article}{}{}
     \name{author}{2}{}{%
       {{hash=PGN}{%
          family={Purohit},
@@ -1657,7 +1657,7 @@
     \field{year}{2010}
   \endentry
 
-  \entry{ruan}{article}{}
+  \entry{ruan}{article}{}{}
     \name{author}{6}{}{%
       {{hash=RL}{%
          family={Ruan},
@@ -1722,7 +1722,7 @@
     \field{year}{2004}
   \endentry
 
-  \entry{sal19}{article}{}
+  \entry{sal19}{article}{}{}
     \name{author}{5}{}{%
       {{hash=SW}{%
          family={Shi},
@@ -1780,7 +1780,7 @@
     \field{year}{2019}
   \endentry
 
-  \entry{sorbelli}{article}{}
+  \entry{sorbelli}{article}{}{}
     \name{author}{5}{}{%
       {{hash=SFB}{%
          family={Sorbelli},
@@ -1830,7 +1830,7 @@
     \field{year}{2024}
   \endentry
 
-  \entry{solisoba}{inbook}{}
+  \entry{solisoba}{inbook}{}{}
     \name{author}{1}{}{%
       {{hash=SOR}{%
          family={Solis-Oba},
@@ -1863,7 +1863,7 @@
     \field{year}{1998}
   \endentry
 
-  \entry{sinaimeri}{article}{}
+  \entry{sinaimeri}{article}{}{}
     \name{author}{4}{}{%
       {{hash=SB}{%
          family={Sinaimeri},
@@ -1900,12 +1900,12 @@
     \field{title}{1 The event-based model}
   \endentry
 
-  \entry{konig}{misc}{}
+  \entry{konig}{misc}{}{}
     \name{author}{1}{}{%
       {{hash=SG}{%
-         family={Szárnyas},
+         family={Sz{\'a}rnyas},
          familyi={S\bibinitperiod},
-         given={Gábor},
+         given={G{\'a}bor},
          giveni={G\bibinitperiod},
       }}%
     }
@@ -1913,7 +1913,7 @@
     \strng{fullhash}{SG1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{labelalpha}{Sz�20}
+    \field{labelalpha}{Sz{\'a}20}
     \field{sortinit}{S}
     \field{sortinithash}{S}
     \verb{doi}
@@ -1924,7 +1924,7 @@
     \field{year}{2020}
   \endentry
 
-  \entry{tavernelli}{article}{}
+  \entry{tavernelli}{article}{}{}
     \name{author}{3}{}{%
       {{hash=TD}{%
          family={Tavernelli},
@@ -1963,7 +1963,7 @@
     \field{year}{2020}
   \endentry
 
-  \entry{thompson}{inproceedings}{}
+  \entry{thompson}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=TCD}{%
          family={Thompson},
@@ -1995,7 +1995,7 @@
     \field{year}{1979}
   \endentry
 
-  \entry{ueno}{article}{}
+  \entry{ueno}{article}{}{}
     \name{author}{3}{}{%
       {{hash=US}{%
          family={Ueno},
@@ -2042,7 +2042,7 @@
     \field{year}{1988}
   \endentry
 
-  \entry{valiant}{article}{}
+  \entry{valiant}{article}{}{}
     \name{author}{1}{}{%
       {{hash=VLG}{%
          family={Valiant},
@@ -2078,7 +2078,7 @@
     \field{year}{1981}
   \endentry
 
-  \entry{warshall}{article}{}
+  \entry{warshall}{article}{}{}
     \name{author}{1}{}{%
       {{hash=WS}{%
          family={Warshall},
@@ -2113,7 +2113,7 @@
     \field{year}{1962}
   \endentry
 
-  \entry{wegner}{inproceedings}{}
+  \entry{wegner}{inproceedings}{}{}
     \name{author}{1}{}{%
       {{hash=WG}{%
          family={Wegner},
@@ -2136,7 +2136,7 @@
     \field{year}{1977}
   \endentry
 
-  \entry{butterwise}{inbook}{}
+  \entry{butterwise}{inbook}{}{}
     \name{author}{1}{}{%
       {{hash=WDS}{%
          family={Wise},
@@ -2168,7 +2168,7 @@
     \field{year}{1981}
   \endentry
 
-  \entry{wang}{inproceedings}{}
+  \entry{wang}{inproceedings}{}{}
     \name{author}{4}{}{%
       {{hash=WY}{%
          family={Wang},
@@ -2220,7 +2220,7 @@
     \field{year}{2021}
   \endentry
 
-  \entry{yeh}{inproceedings}{}
+  \entry{yeh}{inproceedings}{}{}
     \name{author}{3}{}{%
       {{hash=YCH}{%
          family={Yeh},

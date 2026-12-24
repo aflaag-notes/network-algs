@@ -882,7 +882,7 @@
 
         \begin{itemize}
             \item for each $i \in [0, l]$, $V_i := V_i ^1 \times V_i^2$, i.e. each layer in $G$ is the \tit{cartesian product} of the corresponding two layers in $G_1$ and $G_2$;
-            \item $((u^1, u^2), (v^1, v^2)) \in E \iff (u^1, u^2) \in E^1 \land (v^1, v^2) \in E_2$, i.e. there is an edge between two nodes of $G$ if and only if the corresponding nodes were connected in the original graphs.
+            \item $((u^1, u^2), (v^1, v^2)) \in E \iff (u^1, v^1) \in E^1 \land (u^2, v^2) \in E_2$, i.e. there is an edge between two nodes of $G$ if and only if the corresponding nodes were connected in the original graphs.
         \end{itemize}
     \end{frameddefn}
 
