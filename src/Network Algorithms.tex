@@ -1288,7 +1288,7 @@ The \tbf{hypercube network} layout is widely utilized in \href{https://en.wikipe
     }
 
     \cost{
-        The cost of the algorithm is the same of the \cref{alg:first_greedy_avc}, which is $O(m(n +m))$.
+        The cost of the algorithm is the same of the \cref{alg:first_greedy_avc}, which is $O(n + m)$.
     }
 
     \begin{proof}
@@ -1664,7 +1664,7 @@ The \tbf{hypercube network} layout is widely utilized in \href{https://en.wikipe
 
     It has been proven that both the $L(0,1)$-labeling of \href{https://en.wikipedia.org/wiki/Planar_graph}{planar graphs}, and the $L(1,1)$-labeling of general, planar, bounded degree and unit-disk graphs are all \NPComplete problems.
 
-    Now, let the \tbf{diameter} of a graph be the shortest path between each pair of vertices of the graph, and consider the following special form of the $L(2,1)$-labeling problem.
+    Now, let the \tbf{diameter} of a graph $G = (V, E)$ be $$\max_{u, v \in V} \dist_G(u, v)$$ where $\dist_G(u, v)$ is the length of a shortest path from $u$ to $v$ and is $+\infty$ when no such path exists, and consider the following special form of the $L(2,1)$-labeling problem.
 
     \begin{frameddefn}{Distance 2 Labeling problem}
         Given a graph $G = (V, E)$, with diameter 2, the \tbf{Distance 2 Labeling}  (DL) problem asks for the following: is there a $\lambda_{2,1}(G) \le \abs{V(G)}$?
@@ -1688,7 +1688,7 @@ The \tbf{hypercube network} layout is widely utilized in \href{https://en.wikipe
     In order to prove the theorem, we need to consider the following modified version of the DL problem first.
 
     \begin{frameddefn}{Injective Distance 2 Labeling}
-        Given a graph $G = (V, E)$, with diameter 2, the \tbf{Injective Distance 2 Labeling} (IDL) problem, asks for the following: is there an injective function $\func{f}{V(G)}{[0, n - 1]}$ such that $\abs{f(x)- f(y)} \ge 2$ whenever $(x, y) \in E(G)$?
+        Given a graph $G = (V, E)$, the \tbf{Injective Distance 2 Labeling} (IDL) problem, asks for the following: is there an injective function $\func{f}{V(G)}{[0, n - 1]}$ such that $\abs{f(x)- f(y)} \ge 2$ whenever $(x, y) \in E(G)$?
     \end{frameddefn}
 
     We will prove the following theorem regarding the complexity of the IDL problem, which will be used to prove the complexity of the DL problem by reduction.

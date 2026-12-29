@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex Network Algorithms"] 1798132611.59322 "Network Algorithms.aux" "Network Algorithms.bbl" "Network Algorithms" 1798136863.23993 0
-  "./Network_Algorithms-blx.bib" 1798136862.58355 344 b9a53cb296db97caea92c7ca383542c0 ""
+["bibtex Network Algorithms"] 1798554454.54251 "Network Algorithms.aux" "Network Algorithms.bbl" "Network Algorithms" 1798554601.90022 0
+  "./Network_Algorithms-blx.bib" 1798554601.23879 344 b9a53cb296db97caea92c7ca383542c0 ""
   "./references.bib" 1798132044.69884 23563 c35be148a192dfe4ed9bbe6537bd26f6 ""
   "/usr/share/texmf-dist/bibtex/bst/biblatex/biblatex.bst" 1775415801 65510 9a2a51799b543ff279b8ea2dd91ec499 ""
-  "Network Algorithms.aux" 1798136862.54033 40929 42df875161283bdd9e9c3387da661d97 "pdflatex"
+  "Network Algorithms.aux" 1798554601.19179 40929 3b009f94f2ce07f7e514e7a56575c6b2 "pdflatex"
   (generated)
   "Network Algorithms.bbl"
   "Network Algorithms.blg"
   (rewritten before read)
-["pdflatex"] 1798136839.77191 "Network Algorithms.tex" "Network Algorithms.pdf" "Network Algorithms" 1798136863.24066 0
+["pdflatex"] 1798554578.57883 "Network Algorithms.tex" "Network Algorithms.pdf" "Network Algorithms" 1798554601.90072 0
   "../../packages/Nyx/logo.png" 1759341402.38967 91419 8de48debf770a599a084520c83ce5d80 ""
   "../../packages/Nyx/nyx-frames.sty" 1763494587.47954 4411 ae8501e3bb3ad8d6333aa8a36ec2cf41 ""
   "../../packages/Nyx/nyx-intro.sty" 1759341402.38967 3476 d82343305e561945eb7e4f3f9e3a4fe2 ""
@@ -528,12 +528,12 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1794296431 5385779 47c0c393a77fd4a098bacfd57d66b88a ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1794296346 2380435 cf7dec76c4c38d11743606c277436a0b ""
-  "Network Algorithms.aux" 1798136862.54033 40929 42df875161283bdd9e9c3387da661d97 "pdflatex"
-  "Network Algorithms.bbl" 1798132611.67016 62263 40a2b0d654985a919b3571dc53d41542 "bibtex Network Algorithms"
-  "Network Algorithms.out" 1798136862.57855 10966 7da0735755862fadd841b6fc9854b0f9 "pdflatex"
-  "Network Algorithms.run.xml" 1798136862.58577 2670 18cbdf8ae91b2fb1e4694b6d756e2f1b "pdflatex"
-  "Network Algorithms.tex" 1798136745.64134 329646 4dd4276dee940560725e2b44931f0992 ""
-  "Network Algorithms.toc" 1798136862.58577 5236 49c8563ebfc20f4a9331b9b966d0d225 "pdflatex"
+  "Network Algorithms.aux" 1798554601.19179 40929 3b009f94f2ce07f7e514e7a56575c6b2 "pdflatex"
+  "Network Algorithms.bbl" 1798554454.65005 62263 40a2b0d654985a919b3571dc53d41542 "bibtex Network Algorithms"
+  "Network Algorithms.out" 1798554601.23279 10966 7da0735755862fadd841b6fc9854b0f9 "pdflatex"
+  "Network Algorithms.run.xml" 1798554601.24037 2670 18cbdf8ae91b2fb1e4694b6d756e2f1b "pdflatex"
+  "Network Algorithms.tex" 1798554576.92278 329728 b4d6a894573b76dcac45968770cf9c32 ""
+  "Network Algorithms.toc" 1798554601.24037 5236 49c8563ebfc20f4a9331b9b966d0d225 "pdflatex"
   (generated)
   "Network Algorithms.aux"
   "Network Algorithms.log"
